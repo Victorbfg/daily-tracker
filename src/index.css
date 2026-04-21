@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  
+  --color-background: #131313;
+  --color-on-background: #e5e2e1;
+  --color-surface: #131313;
+  --color-on-surface: #e5e2e1;
+  --color-surface-variant: #353534;
+  --color-on-surface-variant: #c7c4d8;
+  --color-primary: #c2c1ff;
+  --color-on-primary: #1900a7;
+  --color-primary-container: #5d59ff;
+  --color-on-primary-container: #faf6ff;
+  --color-secondary: #c4c5dc;
+  --color-on-secondary: #2d2f41;
+  --color-secondary-container: #46485b;
+  --color-on-secondary-container: #b6b7cd;
+  --color-tertiary: #77db8a;
+  --color-on-tertiary: #003915;
+  --color-tertiary-container: #15833c;
+  --color-on-tertiary-container: #e5ffe3;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-outline: #908fa2;
+  --color-outline-variant: #464556;
+  --color-inverse-surface: #e5e2e1;
+  --color-inverse-on-surface: #313030;
+  --color-inverse-primary: #4842eb;
+  
+  --color-surface-dim: #131313;
+  --color-surface-bright: #3a3939;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container: #201f1f;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353534;
+
+  /* Aliases for convenience */
+  --color-bg: var(--color-background);
+  --color-ink: var(--color-on-background);
+  --color-muted: var(--color-on-surface-variant);
+  --color-line: rgba(255, 255, 255, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .liquid-glass {
+    @apply bg-white/[0.03] backdrop-blur-[30px] border border-white/5;
+  }
+  
+  .accent-border {
+    @apply border-l-2 border-primary;
+  }
+  
+  .stat-value {
+    @apply font-mono tracking-tighter;
+  }
+
+  .refractive-glow {
+    background: radial-gradient(circle at 50% 50%, rgba(194, 193, 255, 0.05) 0%, transparent 70%);
+  }
+}
